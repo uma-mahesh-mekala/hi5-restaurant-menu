@@ -1,0 +1,739 @@
+{
+    "restaurant": {
+        "name": "Village Delight Restaurant",
+        "tagline": "Authentic Homestyle Cuisine",
+        "description": "Traditional recipes made with love and fresh local ingredients"
+    },
+    "categories": [
+        {
+            "name": "Non-Veg Biryani's",
+            "items": [
+                {
+                    "name": "Chicken Dum Biryani",
+                    "price": "₹220",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Fry Pieces Biryani",
+                    "price": "₹240",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Special Chicken Biryani",
+                    "price": "₹260",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Thandi Kebab Biryani",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Joint Biryani",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Tikka Biryani",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Lollipop Biryani",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Full Kodi Biryani",
+                    "price": "280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Drum-stick Biryani",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Prawns Biryani",
+                    "price": "₹350",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Apollo Fish Biryani",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Fish Biryani",
+                    "price": "₹250",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Fish Tikka Biryani",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Mutton Biryani",
+                    "price": "₹350",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Dum Biryani Family Pack",
+                    "price": "₹550",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Special Chicken Dum Biryani Family Pack",
+                    "price": "₹750",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Kauzupitta Biryani",
+                    "price": "₹260",
+                    "type": "nonveg"
+                }
+            ]
+        },
+        {
+            "name": "Veg Biryani's",
+            "items": [
+                {
+                    "name": "Kaju Panneer Biryani",
+                    "price": "₹240",
+                    "type": "veg"
+                },
+                {
+                    "name": "Panneer Biryani",
+                    "price": "₹240",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mushroon Biryani",
+                    "price": "₹240",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mixed Veg Biryani",
+                    "price": "₹220",
+                    "type": "veg"
+                },
+                {
+                    "name": "Gobi Biryani",
+                    "price": "₹200",
+                    "type": "veg"
+                },
+                {
+                    "name": "Aloo Biryani",
+                    "price": "₹180",
+                    "type": "veg"
+                },
+                {
+                    "name": "Special Kaju Biryani",
+                    "price": "₹280",
+                    "type": "veg"
+                },
+                {
+                    "name": "Special Kaju Mushroom Biryani",
+                    "price": "₹280",
+                    "type": "veg"
+                },
+                {
+                    "name": "Kaju Panneer Family Pack biryani",
+                    "price": "750",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mixed Veg Family Pack Biryani",
+                    "price": "₹750",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mushroon Veg Family Pack Biryani",
+                    "price": "₹750",
+                    "type": "veg"
+                }
+            ]
+        },
+        {
+            "name": "Roti's & Naans",
+            "items": [
+                {
+                    "name": "Butter Naan (Green and Piece)",
+                    "price": "₹40",
+                    "type": "veg"
+                },
+                {
+                    "name": "Folding Naan",
+                    "price": "₹50",
+                    "type": "veg"
+                },
+                {
+                    "name": "Plain Naan",
+                    "price": "₹35",
+                    "type": "veg"
+                },
+                {
+                    "name": "Rajasthan Naan",
+                    "price": "₹60",
+                    "type": "veg"
+                },
+                {
+                    "name": "Plain Naan",
+                    "price": "₹35",
+                    "type": "veg"
+                },
+                {
+                    "name": "Garlic Naan",
+                    "price": "₹50",
+                    "type": "veg"
+                },
+                {
+                    "name": "Masala Khuchka",
+                    "price": "₹60",
+                    "type": "veg"
+                },
+                {
+                    "name": "Butter Kulcha",
+                    "price": "₹60",
+                    "type": "veg"
+                },
+                {
+                    "name": "Paneer Kulcha",
+                    "price": "₹60",
+                    "type": "veg"
+                },
+                {
+                    "name": "Aloo Paratha",
+                    "price": "₹40",
+                    "type": "veg"
+                },
+                {
+                    "name": "Rumali Roti",
+                    "price": "₹40",
+                    "type": "veg"
+                },
+                {
+                    "name": "Daniya Roti",
+                    "price": "₹30",
+                    "type": "veg"
+                },
+                {
+                    "name": "Pudina Roti",
+                    "price": "₹30",
+                    "type": "veg"
+                },
+                {
+                    "name": "Thandoori Roti",
+                    "price": "25",
+                    "type": "veg"
+                },
+                {
+                    "name": "Butter Roti",
+                    "price": "₹25",
+                    "type": "veg"
+                },
+                {
+                    "name": "Chapathi",
+                    "price": "₹25",
+                    "type": "veg"
+                },
+                {
+                    "name": "Phulka",
+                    "price": "₹20",
+                    "type": "veg"
+                },
+                {
+                    "name": "Laccha Paratha",
+                    "price": "₹35",
+                    "type": "veg"
+                },
+                {
+                    "name": "Methi Paratha",
+                    "price": "₹30",
+                    "type": "veg"
+                },
+                {
+                    "name": "Kothinara Butter Naan",
+                    "price": "₹45",
+                    "type": "veg"
+                }
+            ]
+        },
+        {
+            "name": "Veg Curries",
+            "items": [
+                {
+                    "name": "Panner Butter Masala",
+                    "price": "₹240",
+                    "type": "veg"
+                },
+                {
+                    "name": "Palak Panner",
+                    "price": "₹240",
+                    "type": "veg"
+                },
+                {
+                    "name": "Kaju Panneer Butter Masala",
+                    "price": "₹240",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mushroom Curry",
+                    "price": "₹240",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mixed Veg Curry",
+                    "price": "₹240",
+                    "type": "veg"
+                },
+                {
+                    "name": "Kadi Veg Curry",
+                    "price": "₹200",
+                    "type": "veg"
+                },
+                {
+                    "name": "Muttar Panneer",
+                    "price": "₹220",
+                    "type": "veg"
+                },
+                {
+                    "name": "Veg Kolapuri",
+                    "price": "₹220",
+                    "type": "veg"
+                },
+                {
+                    "name": "Kaju Mushroom",
+                    "price": "₹240",
+                    "type": "veg"
+                },
+                {
+                    "name": "Panner Tikka Mushroom",
+                    "price": "300",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mushroom Tikka",
+                    "price": "₹280",
+                    "type": "nonveg"
+                }
+            ]
+        },
+        {
+            "name": "Non-Veg Curries",
+            "items": [
+                {
+                    "name": "Chicken Curry",
+                    "price": "₹220",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Gongura Chicken",
+                    "price": "₹240",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Pudina Chicken",
+                    "price": "₹240",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Boneless Chicken",
+                    "price": "₹250",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Tikka",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Tandoori Chicken(2Pc)",
+                    "price": "₹220",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Punjabi Chicken",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Mugalai Chicken",
+                    "price": "₹260",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Afgani Chicken",
+                    "price": "₹280",
+                    "type": "veg"
+                },
+                {
+                    "name": "Kadai Chicken",
+                    "price": "260",
+                    "type": "veg"
+                },
+                {
+                    "name": "Andhra Chicken",
+                    "price": "₹240",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Andhra Kheema Chicken",
+                    "price": "₹160",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Kolapai",
+                    "price": "₹260",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Kauzupitta Curry",
+                    "price": "₹280",
+                    "type": "nonveg"
+                }
+            ]
+        },
+        {
+            "name": "Veg Starters",
+            "items": [
+                {
+                    "name": "Veg Manchuria",
+                    "price": "₹150",
+                    "type": "veg"
+                },
+                {
+                    "name": "Paneer Manchuria",
+                    "price": "₹200",
+                    "type": "veg"
+                },
+                {
+                    "name": "Baby corn Manchuria",
+                    "price": "₹180",
+                    "type": "veg"
+                },
+                {
+                    "name": "Gobi Manchuria",
+                    "price": "₹160",
+                    "type": "veg"
+                },
+                {
+                    "name": "Paneer 65",
+                    "price": "₹200",
+                    "type": "veg"
+                },
+                {
+                    "name": "Gobi 65",
+                    "price": "₹150",
+                    "type": "veg"
+                },
+                {
+                    "name": "Chilli Paneer",
+                    "price": "₹200",
+                    "type": "veg"
+                },
+                {
+                    "name": "Chilli Gobi",
+                    "price": "₹160",
+                    "type": "veg"
+                },
+                {
+                    "name": "Crispy corn 65",
+                    "price": "₹170",
+                    "type": "veg"
+                },
+                {
+                    "name": "Crispy Paneer Masala",
+                    "price": "₹200",
+                    "type": "veg"
+                },
+                {
+                    "name": "Chilli corn",
+                    "price": "₹180",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mushroom Tikka",
+                    "price": "₹180",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mixti Veg Curry",
+                    "price": "₹120",
+                    "type": "veg"
+                },
+                {
+                    "name": "Kadai Veg Curry",
+                    "price": "₹130",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mixed Veg Curry",
+                    "price": "₹200",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mushroom Curry",
+                    "price": "₹180",
+                    "type": "veg"
+                },
+                {
+                    "name": "Kushroom Curry",
+                    "price": "₹200",
+                    "type": "veg"
+                },
+                {
+                    "name": "Keji Paneer",
+                    "price": "₹210",
+                    "type": "veg"
+                },
+                {
+                    "name": "Palak Paneer",
+                    "price": "₹200",
+                    "type": "veg"
+                },
+                {
+                    "name": "Veg Kolhapuri",
+                    "price": "₹210",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mutton Paneer",
+                    "price": "₹220",
+                    "type": "veg"
+                },
+                {
+                    "name": "Kadhai Mushroom",
+                    "price": "₹220",
+                    "type": "veg"
+                },
+                {
+                    "name": "Paneer Tikka Mushroom",
+                    "price": "₹230",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mushroom Tikka",
+                    "price": "₹230",
+                    "type": "veg"
+                }
+            ]
+        },
+        {
+            "name": "Non-Veg Starters",
+            "items": [
+                {
+                    "name": "Chilli Chicken",
+                    "price": "₹230",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken 65",
+                    "price": "₹230",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Manchuria",
+                    "price": "₹230",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Boneless Chicken Fry",
+                    "price": "₹2300",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Pakodi",
+                    "price": "₹230",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Fry",
+                    "price": "₹220",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Lollipop",
+                    "price": "₹240",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Magestic",
+                    "price": "₹260",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Gongura Chicken",
+                    "price": "₹230",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Pudina Chicken",
+                    "price": "₹230",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Finger Chicken",
+                    "price": "₹260",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Drumstick",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Prawns Fry",
+                    "price": "₹320",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chilli Prawns",
+                    "price": "₹330",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Prawns 65",
+                    "price": "₹320",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Prawns Manchuria",
+                    "price": "₹330",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "loose Prawns",
+                    "price": "₹330",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Apollo Fish",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chilli Fish",
+                    "price": "₹260",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Apollo Fish Manchuria",
+                    "price": "₹260",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Tava Fish",
+                    "price": "₹260",
+                    "type": "nonveg"
+                }
+            ]
+        },
+        {
+            "name": "Veg Soups",
+            "items": [
+                {
+                    "name": "Sweet Corn Soup",
+                    "price": "₹75",
+                    "type": "beverage"
+                },
+                {
+                    "name": "Tomato Soup",
+                    "price": "₹60",
+                    "type": "beverage"
+                },
+                {
+                    "name": "Veg Clear Soup",
+                    "price": "₹60",
+                    "type": "beverage"
+                },
+                {
+                    "name": "Mushroom Soup",
+                    "price": "₹80",
+                    "type": "beverage"
+                }
+            ]
+        },
+        {
+            "name": "Veg Tandoori's",
+            "items": [
+                {
+                    "name": "Paneer Tikka",
+                    "price": "₹180",
+                    "type": "veg"
+                },
+                {
+                    "name": "Mushroom Tikka",
+                    "price": "₹180",
+                    "type": "veg"
+                },
+                {
+                    "name": "Aloo Tikka",
+                    "price": "₹160",
+                    "type": "veg"
+                },
+                {
+                    "name": "Aloo Shahi Kabab",
+                    "price": "₹160",
+                    "type": "veg"
+                }
+            ]
+        },
+        {
+            "name": "Non-Veg Tandoori's",
+            "items": [
+                {
+                    "name": "Chicken Thandi Kebab",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Kalmi Kebab",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Hartai Kebab",
+                    "price": "₹260",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Haryani Tikka",
+                    "price": "₹260",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Tikka",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Chicken Lemon Tikka",
+                    "price": "₹280",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Thandoori Prawns",
+                    "price": "₹350",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Tandoori Fish",
+                    "price": "₹260",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Thandoori Chicken",
+                    "price": "₹550",
+                    "type": "nonveg"
+                },
+                {
+                    "name": "Mailai Kebab",
+                    "price": "₹280",
+                    "type": "nonveg"
+                }
+            ]
+        }
+    ]
+}
